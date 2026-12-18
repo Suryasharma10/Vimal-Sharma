@@ -122,7 +122,7 @@ export default function Profile() {
           </div>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((service) => (
-              <article key={service.number} className="rounded-2xl border border-stone-200 bg-transparent p-5 dark:border-stone-800 dark:bg-transparent sm:p-6">
+              <article key={service.number} className="rounded-2xl border border-stone-200  p-5 dark:bg-black/40 sm:p-6">
                 <p className="text-sm font-bold tracking-wider text-cyan-800 dark:text-cyan-400">{service.number}</p>
                 <h3 className="mt-4 text-lg font-semibold text-stone-950 dark:text-white">{service.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-stone-600 dark:text-stone-300">{service.detail}</p>

@@ -14,9 +14,9 @@ const pageTitles = {
 
 export default function App() {
   const [theme, setTheme] = useState(
-    () => window.localStorage.getItem("theme") || "light",
+    () => window.localStorage.getItem("theme") || "dark",
   );
-  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  const path = window.location.pathname.replace(/\/+$/, "") || "/profile";
   const materialCategoryId = path.startsWith("/materials/")
     ? path.slice("/materials/".length).split("/")[0]
     : null;
@@ -52,7 +52,7 @@ export default function App() {
       <Header
         theme={theme}
         onToggleTheme={() =>
-          setTheme((currentTheme) => currentTheme === "light" ? "dark" : "light")
+          setTheme((currentTheme) => currentTheme === "dark" ? "light" : "dark")
         }
       />
       <main className="flex-1">{page}</main>
