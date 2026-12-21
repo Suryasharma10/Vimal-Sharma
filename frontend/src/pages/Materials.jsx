@@ -1,3 +1,4 @@
+import MaterialImage from "../components/common/MaterialImage";
 import { materialCategories } from "../data/materials";
 
 export default function Materials() {
@@ -22,14 +23,7 @@ export default function Materials() {
             href={`/materials/${category.id}`}
             className="group overflow-hidden rounded-2xl border  bg-transparent shadow-sm transition hover:-translate-y-1 hover:border-amber-400 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 border-white dark:bg-transparent"
           >
-            <div className="aspect-[16/10] overflow-hidden bg-transparent dark:bg-transparent">
-              <img
-                src={category.image}
-                alt={category.imageAlt}
-                className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                loading="lazy"
-              />
-            </div>
+            <MaterialImage src={category.image} alt={category.imageAlt} />
             <div className="p-5 sm:p-6">
               <div className="flex items-start justify-between gap-3">
                 <div>

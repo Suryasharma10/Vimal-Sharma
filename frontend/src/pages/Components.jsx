@@ -1,3 +1,4 @@
+import MaterialImage from "../components/common/MaterialImage";
 import { materialCategories } from "../data/materials";
 
 export default function Components({ categoryId }) {
@@ -34,7 +35,7 @@ export default function Components({ categoryId }) {
         <ul className="divide-y divide-stone-200 dark:divide-stone-800">
           {category.items.map((item, index) => (
             <li key={`${item.name}-${item.company}-${index}`} className="grid grid-cols-1 gap-4 p-4 sm:grid-cols-[minmax(8rem,12rem)_1fr_1fr] sm:items-center sm:gap-6 sm:px-6 sm:py-5">
-              <img src={item.image} alt={item.name} className="aspect-[16/10] w-full rounded-lg bg-transparent object-cover dark:bg-transparent sm:aspect-[4/3]" loading="lazy" />
+              <MaterialImage src={item.image} alt={item.name} className="w-full rounded-lg" />
               <div>
                 <p className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400 sm:hidden">Material</p>
                 <h2 className="mt-1 text-base font-semibold text-stone-950 dark:text-white sm:mt-0">{item.name}</h2>

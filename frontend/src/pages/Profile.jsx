@@ -41,7 +41,7 @@ export default function Profile() {
               Building with care, from plan to finish.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-stone-600 dark:text-stone-300 sm:text-lg sm:leading-8">
-              Vimal Sharma is a Project Manager with 13 years of experience in construction. He leads work across houses, apartments, residences, civil engineering projects, and painting assignments.
+              Vimal Sharma is a Project Manager who leads construction work across houses, apartments, residences, civil engineering projects, and painting assignments.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -54,10 +54,7 @@ export default function Profile() {
             </div>
 
             <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4 border-t border-stone-300 dark:border-white/15 pt-6">
-              <div>
-                <p className="text-3xl font-bold text-cyan-800 dark:text-cyan-300">13</p>
-                <p className="mt-1 text-sm text-stone-600 dark:text-stone-300">Years of experience</p>
-              </div>
+
               <div className="min-w-40">
                 <p className="text-lg font-semibold">Project Manager</p>
                 <p className="mt-1 text-sm text-stone-600 dark:text-stone-300">Vimal Sharma</p>
@@ -71,7 +68,7 @@ export default function Profile() {
 
           <div className="relative mx-auto w-full max-w-md lg:ml-auto">
             <div aria-hidden="true" className="absolute -inset-4 rounded-[2rem] border border-cyan-300/20" />
-            <div className="relative overflow-hidden rounded-[1.5rem] border border-stone-300 shadow-2xl dark:border-white/15 shadow-black/40">
+            <div className="profile-card-3d relative overflow-hidden rounded-[1.5rem] border border-stone-300 text-white shadow-2xl shadow-black/40 dark:border-white/15">
               <img
                 src="/images/profile/vimal-sharma.jpeg"
                 alt="Vimal Sharma, Project Manager at A S Infra & Trading"
@@ -82,10 +79,7 @@ export default function Profile() {
                 <p className="mt-1 text-sm font-medium text-cyan-200">Project Manager · A S INFRA &amp; TRADING</p>
               </div>
             </div>
-            <div className="absolute -bottom-5 -left-3 rounded-xl border border-stone-300 bg-white/70 px-4 py-3 text-slate-950 shadow-xl backdrop-blur-sm dark:bg-slate-900/80 dark:text-white sm:-left-7 sm:px-5">
-              <p className="text-2xl font-extrabold leading-none text-cyan-700">13 years</p>
-              <p className="mt-1 text-xs font-semibold text-slate-600">of construction experience</p>
-            </div>
+
           </div>
         </div>
       </section>
