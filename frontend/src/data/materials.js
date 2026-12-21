@@ -1,12 +1,12 @@
 export const materialCategories = [
   {
     id: "steel", name: "Steel", subtitle: "TMT reinforcement bars",
-    image: "/images/materials/steel-tmt.png", imageAlt: "TMT reinforcement bars",
-    brands: ["Tata Tiscon", "Kamdhenu", "Rogta"],
+    image: "/images/materials/steel-unbranded.jpeg", imageAlt: "TMT reinforcement bars",
+    brands: ["Tata Tiscon", "Kamdhenu", "Rungta"],
     items: [
-      { name: "TMT Reinforcement Bars", company: "Tata Tiscon", image: "/images/materials/steel-tmt.png" },
-      { name: "TMT Reinforcement Bars", company: "Kamdhenu", image: "/images/materials/steel-tmt.png" },
-      { name: "TMT Reinforcement Bars", company: "Rogta", image: "/images/materials/steel-tmt.png" },
+      { name: "TMT Reinforcement Bars", company: "Tata Tiscon", image: "/images/materials/steel-tata-tiscon.jpeg" },
+      { name: "TMT Reinforcement Bars", company: "Kamdhenu", image: "/images/materials/steel-kamdhenu.jpeg" },
+      { name: "TMT Reinforcement Bars", company: "Rungta", image: "/images/materials/steel-rungta.jpeg" },
     ],
   },
   {
@@ -17,31 +17,31 @@ export const materialCategories = [
   },
   {
     id: "cement", name: "Cement", subtitle: "Cement for construction work",
-    image: "/images/materials/ultratech-cement.png", imageAlt: "Cement bag reference photo",
-    brands: ["UltraTech", "Mycem", "Birla"],
+    image: "/images/materials/cement-unbranded.jpg", imageAlt: "Loose construction cement",
+    brands: ["UltraTech", "Mycem", "MP Birla Samrat"],
     items: [
-      { name: "Cement", company: "UltraTech", image: "/images/materials/ultratech-cement.png" },
-      { name: "Cement", company: "Mycem", image: "/images/materials/ultratech-cement.png" },
-      { name: "Cement", company: "Birla", image: "/images/materials/ultratech-cement.png" },
+      { name: "Cement", company: "UltraTech", image: "/images/materials/cement-ultratech.jpg" },
+      { name: "Cement", company: "Mycem", image: "/images/materials/cement-mycem.jpg" },
+      { name: "Cement", company: "MP Birla Samrat", image: "/images/materials/cement-mp-birla-samrat.jpg" },
     ],
   },
   {
     id: "plumbing", name: "Plumbing Pipes", subtitle: "Pipes and plumbing fittings",
-    image: "/images/materials/supreme-pipes.png", imageAlt: "Plumbing pipe reference photo",
+    image: "/images/materials/plumbing-unbranded.jpg", imageAlt: "Unbranded plumbing pipes and fittings",
     brands: ["Supreme", "Prince"],
     items: [
-      { name: "Plumbing Pipes", company: "Supreme", image: "/images/materials/supreme-pipes.png" },
-      { name: "Plumbing Pipes", company: "Prince", image: "/images/materials/supreme-pipes.png" },
+      { name: "Plumbing Pipes", company: "Supreme", image: "/images/materials/plumbing-supreme.jpg" },
+      { name: "Plumbing Pipes", company: "Prince", image: "/images/materials/plumbing-prince.jpg" },
     ],
   },
   {
     id: "floor-wall-tiles", name: "Floor and Wall Tiles", subtitle: "Tile choices for floors and walls",
-    image: "/images/materials/stone-surface.png", imageAlt: "Stone-finish surface reference",
+    image: "/images/materials/tiles-main.jpg", imageAlt: "Interior floor and wall tiles",
     brands: ["Kajaria", "Somany", "Liza"],
     items: [
-      { name: "Floor and Wall Tiles (up to ₹50/sq. ft.)", company: "Kajaria", image: "/images/materials/stone-surface.png" },
-      { name: "Floor and Wall Tiles (up to ₹50/sq. ft.)", company: "Somany", image: "/images/materials/stone-surface.png" },
-      { name: "Floor and Wall Tiles (up to ₹50/sq. ft.)", company: "Liza", image: "/images/materials/stone-surface.png" },
+      { name: "Floor Tiles", company: "Kajaria", image: "/images/materials/tiles-mytyles.jpg" },
+      { name: "Wall Tiles", company: "Somany", image: "/images/materials/wall-tiles.jpg" },
+      { name: "Wall Tiles", company: "Liza", image: "/images/materials/tiles-liza.jpg" },
     ],
   },
   {
