@@ -15,21 +15,21 @@ body,
 body {
   position: relative;
   isolation: isolate;
-  background-color: #fafaf9;
+  background-color: #ffffff;
 }
 
 html.dark body {
-  background-color: #080706;
+  background-color: #0b1730;
 }
 
-body::before {
+body.home-route::before {
   position: fixed;
   z-index: -1;
   inset: 0;
   background-image: url("/images/profile/as-infra-logo.png");
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: 100% auto;
   content: "";
   opacity: 0.13;
   pointer-events: none;
@@ -38,23 +38,6 @@ body::before {
 #root {
   min-height: 100vh;
 }
-
-
-body.contact-route {
-  background: linear-gradient(135deg, #dbeafe 0%, #f8fafc 48%, #ffedd5 100%);
-  background-attachment: fixed;
-}
-
-html.dark body.contact-route {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 52%, #292524 100%);
-  background-attachment: fixed;
-}
-
-body.contact-route::before {
-  opacity: 0;
-}
-
-
 
 .profile-card-3d {
   transition: transform 250ms ease, box-shadow 250ms ease;
@@ -71,4 +54,11 @@ body.contact-route::before {
   .profile-card-3d {
     transition: none;
   }
+}
+html.dark .contact-form select,
+html.dark .contact-form select option,
+html.dark .contact-form select optgroup {
+  background-color: #000000;
+  color: #ffffff;
+  color-scheme: dark;
 }

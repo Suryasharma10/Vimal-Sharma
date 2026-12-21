@@ -82,7 +82,7 @@ export default function ContactForm() {
 
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
-      <form onSubmit={handleSubmit} className="grid gap-5 sm:grid-cols-2">
+      <form onSubmit={handleSubmit} className="contact-form grid gap-5 sm:grid-cols-2">
         <label className="grid gap-2 text-sm font-medium">
           Name
           <input

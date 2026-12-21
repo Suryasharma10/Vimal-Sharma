@@ -1,4 +1,5 @@
 const navLinks = [
+  { label: "Home", href: "/" },
   { label: "Profile", href: "/profile" },
   { label: "Experience", href: "/experience" },
   { label: "Materials", href: "/materials" },

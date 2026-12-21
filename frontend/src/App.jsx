@@ -16,14 +16,14 @@ export default function App() {
   const [theme, setTheme] = useState(
     () => window.localStorage.getItem("theme") || "dark",
   );
-  const path = window.location.pathname.replace(/\/+$/, "") || "/profile";
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
   const materialCategoryId = path.startsWith("/materials/")
     ? path.slice("/materials/".length).split("/")[0]
     : null;
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
-    document.body.classList.toggle("contact-route", path === "/contact");
+    document.body.classList.toggle("home-route", path === "/");
     window.localStorage.setItem("theme", theme);
   }, [theme, path]);
 
