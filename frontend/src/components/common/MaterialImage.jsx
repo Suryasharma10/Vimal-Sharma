@@ -1,6 +1,6 @@
 export default function MaterialImage({ src, alt, className = "" }) {
   return (
-    <div className={`relative isolate aspect-[4/3] overflow-hidden ${className}`}>
+    <div className={`relative isolate aspect-[4/3] overflow-hidden rounded-[2%] ${className}`}>
       <img
         src={src}
         alt=""

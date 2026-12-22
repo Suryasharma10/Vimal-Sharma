@@ -29,7 +29,7 @@ body.home-route::before {
   background-image: url("/images/profile/as-infra-logo.png");
   background-position: center;
   background-repeat: no-repeat;
-  background-size: 100% auto;
+  background-size: cover;
   content: "";
   opacity: 0.13;
   pointer-events: none;
@@ -61,4 +61,143 @@ html.dark .contact-form select optgroup {
   background-color: #000000;
   color: #ffffff;
   color-scheme: dark;
+}
+.home-hero-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(ellipse at 12% 12%, rgb(6 182 212 / 0.13), transparent 45%),
+    linear-gradient(rgb(100 116 139 / 0.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(100 116 139 / 0.10) 1px, transparent 1px);
+  background-size: auto, 44px 44px, 44px 44px;
+  mask-image: linear-gradient(to bottom, black, transparent 95%);
+}
+
+.home-eyebrow {
+  color: #155e75;
+  border-color: rgb(8 145 178 / 0.32);
+  background: rgb(207 250 254 / 0.65);
+}
+
+html.dark .home-eyebrow {
+  color: #a5f3fc;
+  border-color: rgb(103 232 249 / 0.28);
+  background: rgb(8 47 73 / 0.65);
+}
+
+.home-accent {
+  color: #0e7490;
+}
+
+html.dark .home-accent {
+  color: #67e8f9;
+}
+
+.home-primary {
+  background: #0891b2;
+  color: white;
+  box-shadow: 0 8px 22px rgb(8 145 178 / 0.25);
+}
+
+.home-primary:hover {
+  background: #0e7490;
+}
+
+.home-secondary {
+  border-color: rgb(100 116 139 / 0.45);
+  background: rgb(255 255 255 / 0.55);
+}
+
+html.dark .home-secondary {
+  background: rgb(15 23 42 / 0.55);
+}
+
+.home-secondary:hover {
+  border-color: #0891b2;
+}
+
+.home-primary, .home-secondary, .home-service, .home-arrow {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background-color 220ms ease;
+}
+
+.home-photo-frame {
+  background: #17334a;
+  box-shadow: 0 24px 55px rgb(8 47 73 / 0.28);
+}
+
+.home-photo {
+  transition: transform 500ms ease;
+}
+
+.home-photo-caption {
+  background: linear-gradient(to top, rgb(2 6 23 / 0.88), transparent);
+  pointer-events: none;
+}
+
+.home-visual-line {
+  position: absolute;
+  inset: auto 12% -10px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #06b6d4, transparent);
+  opacity: 0.75;
+}
+
+.home-service {
+  background: rgb(248 250 252 / 0.78);
+  border-color: rgb(148 163 184 / 0.35);
+  backdrop-filter: blur(12px);
+}
+
+html.dark .home-service {
+  background: rgb(15 23 42 / 0.72);
+  border-color: rgb(148 163 184 / 0.22);
+}
+
+.home-service-icon {
+  color: #0e7490;
+  background: rgb(6 182 212 / 0.14);
+}
+
+html.dark .home-service-icon {
+  color: #67e8f9;
+}
+
+.home-arrow {
+  display: inline-block;
+}
+
+.home-primary:focus-visible, .home-secondary:focus-visible,
+.home-service:focus-visible, .home-text-link:focus-visible {
+  outline: 2px solid #0891b2;
+  outline-offset: 4px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-primary:hover, .home-secondary:hover, .home-service:hover {
+    transform: translateY(-4px);
+    border-color: #0891b2;
+    box-shadow: 0 14px 30px rgb(8 47 73 / 0.18);
+  }
+  .home-service:hover .home-arrow, .home-primary:hover .home-arrow,
+  .home-secondary:hover .home-arrow, .home-text-link:hover .home-arrow {
+    transform: translateX(4px);
+  }
+  .home-photo-frame:hover .home-photo {
+    transform: scale(1.045);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-intro, .home-visual, .home-service {
+    animation: home-reveal 600ms backwards;
+  }
+  .home-visual { animation-delay: 100ms; }
+  .home-service { animation-delay: calc(140ms + var(--card-index) * 65ms); }
+}
+
+@keyframes home-reveal {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
 }
